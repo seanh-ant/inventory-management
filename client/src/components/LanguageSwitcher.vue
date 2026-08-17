@@ -89,6 +89,10 @@ const selectLanguage = (locale) => {
 </script>
 
 <style scoped>
+/* This component lives in App.vue's dark sidebar footer, so the trigger
+   button uses a dark/transparent theme; the dropdown itself stays a light
+   surface and opens upward since the trigger sits near the bottom of the
+   viewport. */
 .language-switcher {
   position: relative;
 }
@@ -97,33 +101,39 @@ const selectLanguage = (locale) => {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.5rem 0.875rem;
-  background: white;
-  border: 1px solid #e2e8f0;
+  padding: 0.5rem 0.625rem;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 8px;
   cursor: pointer;
   transition: all 0.2s ease;
   font-family: inherit;
   font-size: 0.875rem;
-  color: #334155;
+  color: #e2e8f0;
+  width: 100%;
 }
 
 .language-button:hover {
-  background: #f8fafc;
-  border-color: #cbd5e1;
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.16);
 }
 
 .globe-icon {
-  color: #64748b;
+  color: #94a3b8;
   flex-shrink: 0;
 }
 
 .language-label {
   font-weight: 500;
+  flex: 1;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .chevron {
-  color: #64748b;
+  color: #94a3b8;
   transition: transform 0.2s ease;
   flex-shrink: 0;
 }
@@ -132,15 +142,17 @@ const selectLanguage = (locale) => {
   transform: rotate(180deg);
 }
 
+/* Opens upward and stays left-aligned so it doesn't get clipped off-screen
+   when the sidebar is collapsed to a narrow icon rail. */
 .dropdown-menu {
   position: absolute;
-  top: calc(100% + 0.5rem);
-  right: 0;
+  bottom: calc(100% + 0.5rem);
+  left: 0;
   min-width: 160px;
   background: white;
   border: 1px solid #e2e8f0;
   border-radius: 10px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
   z-index: 1000;
   overflow: hidden;
 }
