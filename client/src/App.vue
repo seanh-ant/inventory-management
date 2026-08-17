@@ -152,7 +152,8 @@ const NAV_ITEMS = [
   { path: '/orders', labelKey: 'nav.orders', icon: 'orders' },
   { path: '/spending', labelKey: 'nav.finance', icon: 'finance' },
   { path: '/demand', labelKey: 'nav.demandForecast', icon: 'demand' },
-  { path: '/reports', label: 'Reports', icon: 'reports' }
+  { path: '/reports', label: 'Reports', icon: 'reports' },
+  { path: '/restocking', label: 'Restocking', icon: 'restocking' }
 ]
 
 // Key used to persist the collapsed/expanded sidebar preference across reloads.

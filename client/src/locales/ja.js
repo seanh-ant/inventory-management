@@ -126,6 +126,23 @@ export default {
       status: 'ステータス',
       expectedDelivery: '予定配達日',
       actualDelivery: '実際の配達日'
+    },
+    submitted: {
+      title: '発注済み注文',
+      emptyState: 'まだ発注済みの補充注文はありません。',
+      emptyHint: '「補充」タブから補充注文を行うとここに表示されます。',
+      orderLabel: '注文',
+      placedOn: '発注日',
+      itemsCount: '{count}件',
+      totalCost: '合計金額',
+      table: {
+        sku: 'SKU',
+        name: '品目',
+        quantity: '数量',
+        leadTime: '納期',
+        expectedDelivery: '予定配達日'
+      },
+      days: '{count}日'
     }
   },
 
@@ -206,7 +223,8 @@ export default {
     backordered: 'バックオーダー',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
-    adequate: '適量'
+    adequate: '適量',
+    submitted: '発注済み'
   },
 
   // Trends

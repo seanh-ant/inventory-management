@@ -37,3 +37,7 @@ purchase_orders = load_json_file('purchase_orders.json')
 
 # All data is now loaded from JSON files in the data/ directory
 # This allows for easier maintenance and updates of the sample data
+
+# In-memory store for restocking orders submitted through POST /api/orders/restock.
+# Reset whenever the server restarts (no database).
+submitted_orders = []
