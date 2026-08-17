@@ -126,6 +126,23 @@ export default {
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
+    },
+    submitted: {
+      title: 'Submitted Orders',
+      emptyState: 'No submitted restocking orders yet.',
+      emptyHint: 'Place a restocking order from the Restocking tab to see it here.',
+      orderLabel: 'Order',
+      placedOn: 'Placed',
+      itemsCount: '{count} items',
+      totalCost: 'Total Cost',
+      table: {
+        sku: 'SKU',
+        name: 'Item',
+        quantity: 'Qty',
+        leadTime: 'Lead Time',
+        expectedDelivery: 'Expected Delivery'
+      },
+      days: '{count} days'
     }
   },
 
@@ -206,7 +223,8 @@ export default {
     backordered: 'Backordered',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
-    adequate: 'Adequate'
+    adequate: 'Adequate',
+    submitted: 'Submitted'
   },
 
   // Trends
