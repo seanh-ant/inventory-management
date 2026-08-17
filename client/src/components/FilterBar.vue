@@ -1,7 +1,6 @@
 <template>
   <div class="filters-bar">
     <div class="filters-container">
-      <div class="filters-grid">
         <div class="filter-group">
           <label>{{ t('filters.timePeriod') }}</label>
           <select v-model="selectedPeriod" class="filter-select">
@@ -53,7 +52,6 @@
             <option value="backordered">{{ t('status.backordered') }}</option>
           </select>
         </div>
-      </div>
 
       <button
         class="reset-filters-btn"
@@ -101,29 +99,22 @@ export default {
 </script>
 
 <style scoped>
+/* Sits inside App.vue's sticky .topbar now, so it no longer needs its own
+   background/border/position - the top bar wrapper handles stickiness. */
 .filters-bar {
-  background: #f8fafc;
-  border-bottom: 1px solid #e2e8f0;
-  padding: 0.75rem 0;
-  position: sticky;
-  top: 70px;
-  z-index: 90;
+  padding: 0.5rem 0;
+  width: 100%;
 }
 
 .filters-container {
-  max-width: 1600px;
-  margin: 0 auto;
-  padding: 0 2rem;
+  margin: 0;
+  padding: 0;
   display: flex;
   align-items: center;
-  gap: 1rem;
-}
-
-.filters-grid {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  flex: 1;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  width: 100%;
 }
 
 .filter-group {
